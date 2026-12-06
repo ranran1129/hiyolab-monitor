@@ -56,6 +56,7 @@
     "Ama1AIcs4AM",
     "Ama1QIcs4AM",
     "Ama1gIcs4AM",
+    "Ama3gIcs4AM",
     "Ama3wIcs4AM",
     "Ama4AIcs4AM",
     "AmawwIcs4AM",
@@ -79,7 +80,9 @@
     "Ama-QIcs4AM",
     "Ama-gIcs4AM",
     "Ama-wIcs4AM",
-    "Ama_AIcs4AM"
+    "Ama_AIcs4AM",
+    "Ama_QIcs4AM",
+    "Ama_gIcs4AM"
   ],
   "kawada_bangumi_nationwide": []
 }
